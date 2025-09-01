@@ -37,3 +37,17 @@
     rm -r second-project (от англ. remove, «удалить» + recursive, «рекурсивный») — удали папку second-project и всё, что она содержит. 
 	
 ---
+##### Дополнение
+
+HEAD --> указатель, который ссылается на последний коммит.
+Коммит --> состояния проекта в определенные моменты времени.
+Статусы файлов:
+<untracked/tracked, staged, modified>
+
+```mermaid
+graph LR;
+  untracked -- "git add" --> staged;
+  staged    -- "git commit" --> tracked/comitted;
+
+```
+---
